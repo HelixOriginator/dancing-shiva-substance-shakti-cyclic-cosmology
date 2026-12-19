@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://helixoriginator.github.io/dancing-shiva-substance-shakti-cyclic-cosmology/sitemap.xml
